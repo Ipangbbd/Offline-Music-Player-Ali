@@ -35,16 +35,26 @@
     --ring: 180 80% 60%;
 
     --radius: 1.5rem;
-    
+
     /* Glassmorphic colors */
     --glass-bg: 220 20% 20% / 0.4;
     --glass-border: 0 0% 100% / 0.15;
     --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-    
+
     /* Gradient colors */
     --gradient-teal: linear-gradient(135deg, hsl(180 80% 60%), hsl(200 70% 55%));
     --gradient-purple: linear-gradient(135deg, hsl(260 60% 65%), hsl(280 70% 70%));
     --gradient-player: linear-gradient(135deg, hsl(180 80% 60% / 0.3), hsl(260 60% 65% / 0.3));
+  }
+}
+
+#lyrics-card {
+  height: 89vh;
+}
+
+@media(max-width: 960px) {
+  #lyrics-card {
+    display: none;
   }
 }
 
@@ -66,7 +76,7 @@
     border: 1px solid rgba(255, 255, 255, 0.1);
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
   }
-  
+
   .glass-card-strong {
     background: rgba(255, 255, 255, 0.08);
     backdrop-filter: blur(30px);
@@ -74,68 +84,70 @@
     border: 1px solid rgba(255, 255, 255, 0.15);
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
   }
-  
+
   @keyframes rotate {
     from {
       transform: rotate(0deg);
     }
+
     to {
       transform: rotate(360deg);
     }
   }
-  
+
   @keyframes pulse-ring {
     0% {
       transform: scale(0.95);
       opacity: 0.7;
     }
+
     50% {
       transform: scale(1);
       opacity: 1;
     }
+
     100% {
       transform: scale(0.95);
       opacity: 0.7;
     }
   }
-  
+
   .animate-rotate {
     animation: rotate 20s linear infinite;
   }
-  
+
   .animate-pulse-ring {
     animation: pulse-ring 2s ease-in-out infinite;
   }
-  
+
   .gradient-teal {
     background: var(--gradient-teal);
   }
-  
+
   .gradient-purple {
     background: var(--gradient-purple);
   }
-  
+
   .gradient-player {
     background: var(--gradient-player);
   }
-  
+
   /* Scrollbar styling */
   .custom-scrollbar::-webkit-scrollbar {
     width: 6px;
   }
-  
+
   .custom-scrollbar::-webkit-scrollbar-track {
     background: rgba(255, 255, 255, 0.05);
     border-radius: 10px;
   }
-  
+
   .custom-scrollbar::-webkit-scrollbar-thumb {
     background: rgba(255, 255, 255, 0.2);
     border-radius: 10px;
   }
-  
+
   .custom-scrollbar::-webkit-scrollbar-thumb:hover {
     background: rgba(255, 255, 255, 0.3);
   }
 }
-
