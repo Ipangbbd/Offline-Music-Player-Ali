@@ -45,7 +45,26 @@
     --gradient-teal: linear-gradient(135deg, hsl(180 80% 60%), hsl(200 70% 55%));
     --gradient-purple: linear-gradient(135deg, hsl(260 60% 65%), hsl(280 70% 70%));
     --gradient-player: linear-gradient(135deg, hsl(180 80% 60% / 0.3), hsl(260 60% 65% / 0.3));
+
+    /* Spotify Colors */
+    --spotify-black: #121212;
+    --spotify-dark: #181818;
+    --spotify-light: #282828;
+    --spotify-green: #1DB954;
+    --spotify-green-hover: #1ed760;
   }
+}
+
+.spotify-card {
+  @apply bg-[#181818] hover:bg-[#282828] transition-colors rounded-lg overflow-hidden;
+}
+
+.spotify-button-primary {
+  @apply bg-[#1DB954] hover:bg-[#1ed760] text-black font-bold rounded-full transition-all;
+}
+
+.spotify-text-muted {
+  @apply text-[#b3b3b3];
 }
 
 #lyrics-card {
